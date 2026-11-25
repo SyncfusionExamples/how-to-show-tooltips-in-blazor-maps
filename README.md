@@ -6,7 +6,7 @@ This sample demonstrates tooltip customization in the Syncfusion [Blazor Maps](h
 
 **Example**: https://blazor.syncfusion.com/demos/maps/tooltip?theme=bootstrap5
 
-**Documentation**: https://blazor.syncfusion.com/documentation/maps/user-interactions#tooltip
+**Documentation**: https://help.syncfusion.com/chart-sdk/blazor/maps/user-interactions#tooltip
 
 ## Key Features
 
