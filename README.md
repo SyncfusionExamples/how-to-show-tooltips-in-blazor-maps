@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates tooltip customization in the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component within a hosted Blazor WebAssembly application. The implementation shows how map tooltips can be displayed when interacting with geographic elements and how tooltip content can be customized using HTML markup and template-based values. The sample also illustrates tooltip styling techniques that improve data presentation and provide richer contextual information without cluttering the map surface.
+This sample demonstrates tooltip customization in the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component within a Blazor WebAssembly application (.NET 10). The implementation shows how map tooltips can be displayed when interacting with geographic elements and how tooltip content can be customized using HTML markup and template-based values. The sample also illustrates tooltip styling techniques that improve data presentation and provide richer contextual information without cluttering the map surface.
 
 **Example**: https://blazor.syncfusion.com/demos/maps/tooltip?theme=bootstrap5
 
@@ -17,26 +17,25 @@ This sample demonstrates tooltip customization in the Syncfusion [Blazor Maps](h
 - Shows how tooltip appearance can be customized with colors and styling options.
 - Demonstrates interactive geographic data presentation using tooltip-based information display.
 - Uses tooltip content to provide detailed information without requiring additional UI components.
-- Implements tooltip functionality within the Maps component hosted in `Client/Pages/Index.razor`.
+- Implements tooltip functionality within the Maps component hosted in `Pages/Home.razor`.
 
 ## Prerequisites
 
 - Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- .NET 10 SDK
 
 ## How to Run the Project
 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the solution file:
+2. Open the project file:
 
-   `ShowTooltip.sln`
+   `ShowTooltip.csproj`
 
 3. Restore NuGet packages.
-4. Set the startup project 
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+4. Build the project.
+5. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
 
